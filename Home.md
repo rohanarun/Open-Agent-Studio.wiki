@@ -12,7 +12,7 @@ This repository contains the documentation for **Open Agent Studio**, a revoluti
 4. [Node Descriptions](#node-descriptions)
 5. [Getting Started](#getting-started)
 6. [Advanced Features](#advanced-features)
-7. [Example Use Cases](#example-use-cases)
+7. [No-Code Actions](#example-use-cases)
 
 ---
 
