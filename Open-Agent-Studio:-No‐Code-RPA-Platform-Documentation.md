@@ -8,11 +8,7 @@ This repository contains the documentation for **Open Agent Studio**, a revoluti
 
 1. [Introduction](#introduction)
 2. [Key Features](#key-features)
-3. [No-Code Automation Workflow](#no-code-automation-workflow)
-4. [Node Descriptions](#node-descriptions)
-5. [Getting Started](#getting-started)
-6. [Advanced Features](#advanced-features)
-7. [No-Code Actions](#open-agent-studio-no-code-action-library)
+3. [No-Code Actions](#open-agent-studio-no-code-action-library)
 
 
 ---
