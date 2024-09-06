@@ -8,9 +8,9 @@ Here's the corrected format. I'll encode the first three icon SVGs as examples. 
 
 **Icon:**
 
-```html
+
 <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='feather feather-play-circle'%3E%3Ccircle cx='12' cy='12' r='10'%3E%3C/circle%3E%3Cpolygon points='10 8 16 12 10 16 10 8'%3E%3C/polygon%3E%3C/svg%3E" alt="Start Node Icon">
-```
+
 
 **Description:**  Every automation journey begins with the "Start Node".  It typically launches a program, often a web browser with the initial website for your automation.
 
@@ -26,9 +26,9 @@ Here's the corrected format. I'll encode the first three icon SVGs as examples. 
 
 **Icon:** 
 
-```html
+
 <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='feather feather-mouse-pointer'%3E%3Cpath d='M3 3l7.07 16.97 11.93-11.93 1.41 1.41L3 3z'%3E%3C/path%3E%3C/svg%3E" alt="Move Mouse Icon" >
-```
+
 
 **Description:**  Moves the mouse cursor to a specific screen coordinate, crucial for accurate interactions.
 
@@ -43,9 +43,9 @@ Here's the corrected format. I'll encode the first three icon SVGs as examples. 
 
 **Icon:**
 
-```html
+
 <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='feather feather-cursor'%3E%3Cpath d='M3 3l6.36 13.95L22 21'%3E%3C/path%3E%3C/svg%3E" alt="Click Icon" >
-```
+
 
 **Description:** Simulates different mouse click types, either at exact screen coordinates or by targeting web elements with semantic descriptions.
 
@@ -79,9 +79,9 @@ Here's the corrected format. I'll encode the first three icon SVGs as examples. 
 1. **Encode your SVGs:** Use an online tool like [URL-encoder](https://www.urlencoder.org/) or [Base64 Image Encoder](https://www.base64-image.de/). Paste your SVG code into the encoder and get the encoded string. 
 
 2. **Construct the `img` tag:**
-   ```html 
+    
    <img src="data:image/svg+xml;base64,[YOUR_ENCODED_SVG_STRING]" alt="Icon Description">
-   ```
+   
    - Replace `[YOUR_ENCODED_SVG_STRING]`  with the output from your encoder.
    - Set a descriptive `alt` attribute for accessibility. 
 
