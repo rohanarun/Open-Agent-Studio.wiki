@@ -6,9 +6,9 @@ This documentation provides a detailed look at Open Agent Studio's no-code actio
 
 **Icon:** 
 
-```html
+
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-play-circle"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
-```
+
 
 **Description:**  Every automation journey begins with the "Start Node".  It typically launches a program, often a web browser with the initial website for your automation.
 
@@ -24,9 +24,9 @@ This documentation provides a detailed look at Open Agent Studio's no-code actio
 
 **Icon:** 
 
-```html
+
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-mouse-pointer"><path d="M3 3l7.07 16.97 11.93-11.93 1.41 1.41L3 3z"></path></svg>
-```
+
 
 **Description:**  Moves the mouse cursor to a specific screen coordinate, crucial for accurate interactions.
 
@@ -41,9 +41,9 @@ This documentation provides a detailed look at Open Agent Studio's no-code actio
 
 **Icon:** 
 
-```html
+
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-cursor"><path d="M3 3l6.36 13.95L22 21"></path></svg>
-```
+
 
 **Description:** Simulates different mouse click types, either at exact screen coordinates or by targeting web elements with semantic descriptions.
 
@@ -74,9 +74,9 @@ This documentation provides a detailed look at Open Agent Studio's no-code actio
 
 **Icon:** 
 
-```html
+
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-keyboard"><path d="M2 3h17a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"></path><polyline points="7 10 12 15 17 10"></polyline></svg>
-```
+
 
 **Description:**  Automates keyboard input, allowing your agent to type text or specific keys.
 
@@ -98,9 +98,9 @@ This documentation provides a detailed look at Open Agent Studio's no-code actio
 
 **Icon:** 
 
-```html
+
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-clock"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-```
+
 
 **Description:** Pauses the automation for a specified duration, often needed to let websites load or for other timing-related actions.
 
@@ -114,9 +114,9 @@ This documentation provides a detailed look at Open Agent Studio's no-code actio
 
 **Icon:** 
 
-```html 
+ 
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-monitor"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
-```
+
 
 **Description:**  Opens a program on your computer with specified arguments.
 
@@ -136,9 +136,9 @@ This documentation provides a detailed look at Open Agent Studio's no-code actio
 
 **Icon:** 
 
-```html
+
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-terminal"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg> 
-```
+
 
 **Description:** Executes a bash command in your operating system's terminal.
 
@@ -152,9 +152,9 @@ This documentation provides a detailed look at Open Agent Studio's no-code actio
 
 **Icon:** 
 
-```html
+
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-code"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-```
+
 
 **Description:**  Run custom Python code blocks within your agent, allowing you to extend its functionality beyond the pre-built nodes.
 
@@ -173,9 +173,9 @@ This documentation provides a detailed look at Open Agent Studio's no-code actio
 
 **Icon:** 
 
-```html
+
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-```
+
 
 **Description:**   Extract specific data from  websites or screenshots without needing to understand HTML structure or selectors.
 
@@ -200,9 +200,9 @@ This documentation provides a detailed look at Open Agent Studio's no-code actio
 ### 10. SemanticDescribe
 
 **Icon:** 
-```html
+
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-target"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
-```
+
 
 
 **Description:** Intelligently describes a region of a screenshot using plain English,  useful for dynamically identifying web elements even if they change visuals.
