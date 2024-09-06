@@ -2,8 +2,7 @@
 
 This repository contains the documentation for **Open Agent Studio**, a revolutionary no-code platform for building Robotic Process Automation (RPA) agents. 
 
-**Open Agent Studio Website**: [Link to your website]
-**Download Open Agent Studio**: [Link to download page]
+**Download Compiled Executables Or Run In Open Agent Cloud**: https://cheatlayer.com
 
 ### Table of Contents
 
