@@ -57,7 +57,7 @@ This approach enables robust and adaptable automations that withstand website de
 
 Open Agent Studio offers a comprehensive suite of features to empower anyone, regardless of their technical skills, to build powerful RPAs.
 
-#### 2.1 Semantic Targeting
+#### 1.1 Semantic Targeting
 
 - Define actions and targets using plain English commands.
 - Eliminate the need for complex code selectors.
@@ -66,24 +66,24 @@ Open Agent Studio offers a comprehensive suite of features to empower anyone, re
     - "Extract the text from the table header" 
     - "Enter '{{my_variable}}' into the search field"
 
-#### 2.2 Node-Based Visual Workflow
+#### 1.2 Node-Based Visual Workflow
 
 - Build automations through an intuitive drag-and-drop interface.
 - Utilize various node types representing distinct actions like clicks, keypresses, data extraction, data processing, and web interactions.
 - Connect nodes to define the flow and logic of your automation.
 
-#### 2.3 LLMs for Enhanced Understanding
+#### 1.3 LLMs for Enhanced Understanding
 
 - Understand your semantic targets and translate them into specific actions.
 - Dynamically adapt to website changes.
 - Automate tasks on websites without building custom selectors for each element.
 
-#### 2.4 Variables and Data Management
+#### 1.4 Variables and Data Management
 
 - Define variables to store data and dynamically use it throughout your automation.
 - Manage data from various sources, including web scraping, files (PDF, Docx, CSV, Excel), and API calls.
 
-#### 2.5 Scheduling and Triggers
+#### 1.5 Scheduling and Triggers
 
 - Schedule your agents to run automatically at specific times or intervals using a visual cron scheduler.
 - Trigger agents based on:
@@ -94,7 +94,7 @@ Open Agent Studio offers a comprehensive suite of features to empower anyone, re
     - Phone calls (initiate automations based on voice prompts)
     - Semantic Triggers (initiate automations based on specific screen states)
 
-#### 2.6 Agent Sharing and Community
+#### 1.6 Agent Sharing and Community
 
 - Upload your completed agents to the Cheat Layer community to share with others.
 - Access a library of pre-built agents for various tasks, saving you development time.
@@ -103,14 +103,14 @@ Open Agent Studio offers a comprehensive suite of features to empower anyone, re
 
 Open Agent Studio provides a number of advanced features for building sophisticated and robust automations.
 
-#### 6.1 Looping
+#### 2.1 Looping
 
 - Implement looping mechanisms to iteratively execute actions on multiple targets. 
 - **Loop Total Runs**: Executes a section of the workflow a predetermined number of times.
 - **Loop Node Runs**: Executes a section of the workflow based on the number of times a specific node has executed. 
     - Useful for processing lists of data, scraping multiple pages on a website, or sending out batch emails.
 
-#### 6.2 Conditional Logic
+#### 2.2 Conditional Logic
 
 - Use "If Else" nodes to create branching paths in your automation based on specific conditions.
 - Conditions can be based on:
@@ -119,7 +119,7 @@ Open Agent Studio provides a number of advanced features for building sophistica
     - Regular expressions
 - This enables dynamic execution of actions based on data or website state changes.
 
-#### 6.3 Python Integration
+#### 2.3 Python Integration
 
 - Embed custom Python code blocks within your automation using the "Python Code" node.
 - Access Open Agent Studio's API through the provided `thread_signals` object within your code to:
@@ -131,7 +131,7 @@ Open Agent Studio provides a number of advanced features for building sophistica
     - Integrate with external libraries and services
     - Perform advanced data manipulations
 
-#### 6.4 Web Scraping with "Magic Scraper"
+#### 2.4 Web Scraping with "Magic Scraper"
 
 Efficiently extract data from websites using various "Magic Scraper" configurations.
 
@@ -148,7 +148,7 @@ Efficiently extract data from websites using various "Magic Scraper" configurati
 - Used for further processing within the automation
 - Exported to external services like Google Sheets
 
-#### 6.5 Semantic Element Detection
+#### 2.5 Semantic Element Detection
 
 Combine "SemanticDescribe" and "Click" nodes for robust element interaction.
 
@@ -156,7 +156,7 @@ Combine "SemanticDescribe" and "Click" nodes for robust element interaction.
 - "Click" then uses the captured target for precise interaction.
 - This method improves automation resilience against website design updates.
 
-#### 6.6 Data Processing with GPT-4
+#### 2.6 Data Processing with GPT-4
 
 Leverage GPT-4's capabilities to:
 
@@ -168,7 +168,7 @@ Leverage GPT-4's capabilities to:
 
 Use variables to pass data between nodes and GPT-4 prompts.
 
-#### 6.7 API Integrations
+#### 2.7 API Integrations
 
 Connect with external platforms and services through API calls using the "Send Data" and "Python Code" nodes.
 
@@ -177,7 +177,7 @@ Automate processes involving:
 - Workflow Triggering
 - Real-time Data Exchange
 
-#### 6.8 Agent Management
+#### 2.8 Agent Management
 
 Easily manage your agents through the intuitive interface.
 
@@ -187,7 +187,7 @@ Easily manage your agents through the intuitive interface.
 - Version control for tracking changes.
 - Duplicate existing agents for quick customization.
 
-#### 6.9 Global Variables
+#### 2.9 Global Variables
 
 - Utilize global variables to store data and share it across different nodes within your automation.
 - Access variables through the dropdown menus in node properties.
