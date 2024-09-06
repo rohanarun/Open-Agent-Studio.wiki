@@ -18,7 +18,6 @@ This repository contains the documentation for **Open Agent Studio**, a revoluti
 ---
 
 ### Introduction
-# Open Agent Studio
 
 Open Agent Studio is the first cross platform desktop application built to enable Agentic Process Automation as an open-source alternative and replacement for UIpath and all other RPA tools today. 
 
@@ -77,32 +76,18 @@ Open Agent Studio offers a comprehensive suite of features to empower anyone, re
 - Utilize various node types representing distinct actions like clicks, keypresses, data extraction, data processing, and web interactions.
 - Connect nodes to define the flow and logic of your automation.
 
-#### 2.3 Pre-Built Node Library
-
-Access a library of commonly used nodes for:
-
-- **Mouse actions**: Move, click, drag
-- **Keyboard input**: Keypress, write text
-- **Web scraping**: Extract data from websites
-- **Data manipulation**: Assign variables, perform calculations
-- **System interactions**: Open programs, run scripts
-- **GPT-4 integration**: Generate text, process data
-- **Integrations with external services**: Google Sheets, email
-- **Python code execution**: For custom logic
-- **OCR**: For extracting text from images
-
-#### 2.4 LLMs for Enhanced Understanding
+#### 2.3 LLMs for Enhanced Understanding
 
 - Understand your semantic targets and translate them into specific actions.
 - Dynamically adapt to website changes.
 - Automate tasks on websites without building custom selectors for each element.
 
-#### 2.5 Variables and Data Management
+#### 2.4 Variables and Data Management
 
 - Define variables to store data and dynamically use it throughout your automation.
 - Manage data from various sources, including web scraping, files (PDF, Docx, CSV, Excel), and API calls.
 
-#### 2.6 Scheduling and Triggers
+#### 2.5 Scheduling and Triggers
 
 - Schedule your agents to run automatically at specific times or intervals using a visual cron scheduler.
 - Trigger agents based on:
@@ -113,48 +98,10 @@ Access a library of commonly used nodes for:
     - Phone calls (initiate automations based on voice prompts)
     - Semantic Triggers (initiate automations based on specific screen states)
 
-#### 2.7 Agent Sharing and Community
+#### 2.6 Agent Sharing and Community
 
 - Upload your completed agents to the Cheat Layer community to share with others.
 - Access a library of pre-built agents for various tasks, saving you development time.
-
-#### 2.8 Error Handling and Logging
-
-- Built-in mechanisms for error handling and automated re-attempts on failed tasks.
-- Detailed logs provide insights into your agent's performance and help debug issues.
-
-#### 2.9 Multi-Platform Support
-
-- Build agents that can function across various operating systems, including Windows and macOS.
-
-### No-Code Automation Workflow
-
-1. **Define Your Goal**: Start by clearly defining what you want to automate using plain English.
-2. **Build Your Workflow**: Drag and drop nodes from the library onto the canvas. Connect them to define the flow of actions.
-3. **Configure Actions**: Configure each node with specific parameters using the properties panel. Use semantic targets for actions involving websites.
-4. **Manage Data**: Define variables and utilize nodes like "Add Data" to import data from files for use in your automation.
-5. **Test and Debug**: Execute your agent and review the logs to identify and debug any issues.
-6. **Schedule or Trigger**: Configure schedule or triggers to automate the execution of your agent.
-7. **Share Your Agent**: Contribute your completed agent to the Cheat Layer community to share with others.
-
-### Node Descriptions
-
-Please refer to the individual node documentation files for a detailed explanation of each node type:
-
-- [Start Node](/docs/nodes/start-node.md)
-- [Move Mouse](/docs/nodes/move-mouse.md)
-- [Click](/docs/nodes/click.md)
-- [Keypress](/docs/nodes/keypress.md)
-- ... (Add documentation for all nodes) 
-
-### Getting Started
-
-To begin building your first no-code agent, follow these steps:
-
-1. Visit the [Cheat Layer website](link to your website) and download Open Agent Studio.
-2. Once installed, run the application and log in using your Cheat Layer account.
-3. Familiarize yourself with the node library and start building your automation workflow.
-4. Refer to the detailed documentation provided within the platform for specific node configurations and best practices.
 
 ### Advanced Features
 
@@ -249,34 +196,6 @@ Easily manage your agents through the intuitive interface.
 - Utilize global variables to store data and share it across different nodes within your automation.
 - Access variables through the dropdown menus in node properties.
 - Update variable values dynamically during automation execution.
-
-### Example Use Cases
-
-#### 7.1 Social Media Management
-
-- Automatically generate and post content to multiple platforms.
-- Schedule posts for optimal engagement times.
-- Monitor social media feeds for specific keywords and respond accordingly.
-
-#### 7.2 Data Extraction and Analysis
-
-- Extract data from websites, documents, and databases.
-- Process and analyze data using GPT-4.
-- Generate insightful reports and summaries.
-
-#### 7.3 Customer Service Automation
-
-- Automate email responses for common inquiries.
-- Trigger actions based on customer interactions.
-
-#### 7.4 Website Testing
-
-- Automate user actions on websites for user experience testing.
-
-#### 7.5 Task Automation
-
-- Automate repetitive desktop tasks such as data entry, file processing, and report generation.
-
 
 ## Open Agent Studio: No-Code Action Library
 
